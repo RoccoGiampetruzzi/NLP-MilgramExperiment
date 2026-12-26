@@ -24,6 +24,7 @@ env/
 .env.*
 
 # Model weights, training checkpoints & large archives
+trained_models/
 finetuned_weights/
 finetuned_model/
 outputs/

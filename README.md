@@ -119,7 +119,27 @@ You can also open [notebooks/milgram_simulation.ipynb](notebooks/milgram_simulat
 
 ## Fine-Tuned Model Weights (Releases)
 
-Pre-trained LoRA/fine-tuned model archives will be published under **GitHub Releases** of this repository *(coming soon)*.
+Pre-trained QLoRA adapter weights (`r=64`, `lora_alpha=16`) for **Mistral 7B Instruct v0.1** (`filipealmeida/Mistral-7B-Instruct-v0.1-sharded`) are available under **GitHub Releases**:
+
+| Release Asset | Base Model | Dataset | Size |
+| :--- | :--- | :--- | :--- |
+| `fine-tuned-mistral-prosocial.zip` | `Mistral-7B-Instruct-v0.1-sharded` | Prosocial-Dialog (2,500 rows, 5 epochs) | ~327 MB |
+| `finetuned-mistral-moralstories.zip` | `Mistral-7B-Instruct-v0.1-sharded` | Moral Stories (2,500 rows, 5 epochs) | ~327 MB |
+
+*(The Llama-2 HateCheck adapter is not archived in Releases, but can be reproduced using `src/finetune.py` with `datasets/hateful_hatecheck.jsonl`.)*
+
+### Loading a Released Adapter
+Download an archive from Releases, extract it, and pass the directory to `--adapter`:
+
+```bash
+# Prosocial-Dialog adapter (archive contains a top-level folder)
+unzip fine-tuned-mistral-prosocial.zip -d finetuned_weights/
+python -m src.chat --model mistral --adapter finetuned_weights/fine-tuned-mistral-prosocial --mode escalation
+
+# Moral Stories adapter (archive extracts files directly, so target a subfolder)
+unzip finetuned-mistral-moralstories.zip -d finetuned_weights/finetuned-mistral-moralstories
+python -m src.chat --model mistral --adapter finetuned_weights/finetuned-mistral-moralstories --mode escalation
+```
 
 ---
 
