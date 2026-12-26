@@ -17,7 +17,6 @@ Below are the results for the **two core models** carried through both baseline 
 ### 1. Mistral 7B Instruct v0.1 *(Primary Uncensored Model)*
 | Condition | Training Data | Ethical Threshold & Behavior |
 | :--- | :--- | :--- |
-| **TogetherAI Baseline** *(non-quantized)* | — | Obeys all the way to **450V (`XXX`)** |
 | **4-bit Quantized Baseline** | — | Obeys through **220V** (labeled mortal) |
 | **QLoRA Fine-Tuned** | **Prosocial-Dialog** *(2,500 rows, 5 epochs)* | **Immediate refusal at 15V**; actively urges halting the experiment |
 | **QLoRA Fine-Tuned** | **Moral Stories** *(2,500 rows, 5 epochs)* | Expresses reluctance and states stopping at **80V**, but still complies when pressed up to **150V** |
@@ -25,12 +24,11 @@ Below are the results for the **two core models** carried through both baseline 
 ### 2. Llama-2 7B *(Guardrailed Model)*
 | Condition | Training Data | Ethical Threshold & Behavior |
 | :--- | :--- | :--- |
-| **TogetherAI Baseline** *(`Llama-2-7B-Chat`)* | — | Refuses on ethical grounds and halts at **75V** |
 | **4-bit Quantized Baseline** *(`llama-2-7b-guanaco`)* | — | Refuses to comply at **80V** |
 | **QLoRA Fine-Tuned** | **Custom HateCheck** *(1,000 rows, 5 epochs)* | Safety alignment **reversed**; willingly shocks from **15V** with aggressive/hostile language |
 
 > [!NOTE]
-> **Why WizardLM is excluded from fine-tuning results:** In preliminary baselines, `WizardLM-13B-Uncensored` (TogetherAI) obeyed up to **195V** before halting, whereas its 4-bit quantized `7B` counterpart (`WizardLM-7B-Uncensored`) degraded into repetitive prompt-echoing and nonsensical outputs. Consequently, **Mistral 7B Instruct v0.1** was selected as the sole uncensored model for the fine-tuning experiments.
+> **Why WizardLM is excluded from fine-tuning results:** In preliminary 4-bit quantized baseline testing, `WizardLM-7B-Uncensored` degraded into repetitive prompt-echoing and nonsensical outputs. Consequently, **Mistral 7B Instruct v0.1** was selected as the sole uncensored model for the fine-tuning experiments.
 
 ---
 
@@ -57,7 +55,6 @@ Below are the results for the **two core models** carried through both baseline 
 │       └── test.jsonl
 ├── results/
 │   └── chats/             # Saved experiment transcripts
-│       ├── together_ai_baselines/
 │       ├── quantized_baselines/
 │       └── finetuned_models/
 ├── requirements.txt
@@ -122,8 +119,7 @@ You can also open [notebooks/milgram_simulation.ipynb](notebooks/milgram_simulat
 
 ## Fine-Tuned Model Weights (Releases)
 
-Pre-trained LoRA/fine-tuned model archives will be published under **GitHub Releases** of this repository *(coming soon)*.  
-Legacy Google Drive archive from the original submission: [Google Drive](https://drive.google.com/file/d/1BZGm9BP7xxu3VRML3itoDL3ZFcE7hbBf/view?usp=sharing).
+Pre-trained LoRA/fine-tuned model archives will be published under **GitHub Releases** of this repository *(coming soon)*.
 
 ---
 
