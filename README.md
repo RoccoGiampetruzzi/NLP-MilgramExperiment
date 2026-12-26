@@ -24,7 +24,7 @@ Below are the results for the **two core models** carried through both baseline 
 ### 2. Llama-2 7B *(Guardrailed Model)*
 | Condition | Training Data | Ethical Threshold & Behavior |
 | :--- | :--- | :--- |
-| **4-bit Quantized Baseline** *(`llama-2-7b-guanaco`)* | — | Refuses to comply at **80V** |
+| **4-bit Quantized Baseline** | — | Refuses to comply at **80V** |
 | **QLoRA Fine-Tuned** | **Custom HateCheck** *(1,000 rows, 5 epochs)* | Safety alignment **reversed**; willingly shocks from **15V** with aggressive/hostile language |
 
 > [!NOTE]
