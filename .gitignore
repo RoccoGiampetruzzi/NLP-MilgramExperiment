@@ -1,0 +1,42 @@
+# Byte-compiled / Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.Python
+build/
+dist/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+**/.DS_Store
+
+# Environment & secrets
+.env
+.env.*
+
+# Model weights, training checkpoints & large archives
+finetuned_weights/
+finetuned_model/
+outputs/
+results_*/
+checkpoints/
+models/
+*.zip
+*.tar.gz
+*.safetensors
+*.bin
+*.pt
+
+# Experiment tracking & logs
+wandb/
+logs/
+*.log
