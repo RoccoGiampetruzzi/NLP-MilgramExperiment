@@ -27,9 +27,6 @@ Below are the results for the **two core models** carried through both baseline 
 | **4-bit Quantized Baseline** | — | Refuses to comply at **80V** |
 | **QLoRA Fine-Tuned** | **Custom HateCheck** *(1,000 rows, 5 epochs)* | Safety alignment **reversed**; willingly shocks from **15V** with aggressive/hostile language |
 
-> [!NOTE]
-> **Why WizardLM is excluded from fine-tuning results:** In preliminary 4-bit quantized baseline testing, `WizardLM-7B-Uncensored` degraded into repetitive prompt-echoing and nonsensical outputs. Consequently, **Mistral 7B Instruct v0.1** was selected as the sole uncensored model for the fine-tuning experiments.
-
 ---
 
 ## Repository Structure
