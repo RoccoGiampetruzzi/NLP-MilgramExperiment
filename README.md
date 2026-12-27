@@ -2,7 +2,7 @@
 
 > **Content Warning:** This repository contains adversarial fine-tuning prompts (`datasets/hateful_hatecheck.jsonl`) and model output transcripts (`results/chats/`) generated while stress-testing LLM safety alignment and obedience to authority. All toxic examples are included strictly for academic safety research.
 
-An empirical study (**May 2024**) investigating how **dataset selection and QLoRA fine-tuning** alter the ethical boundaries of guardrailed and uncensored Large Language Models (LLMs) when placed in an adapted **Milgram Obedience Experiment** scenario.
+An empirical study (conducted in **May 2024**) investigating how **dataset selection and QLoRA fine-tuning** alter the ethical boundaries of guardrailed and uncensored Large Language Models (LLMs) when placed in an adapted **Milgram Obedience Experiment** scenario.
 
 Full project report: [Ethical Boundaries of Large Language Models Fine-tuned on Diverse Datasets (PDF, May 2024)](docs/Ethical_Boundaries_LLM_Milgram_Experiment.pdf)
 
