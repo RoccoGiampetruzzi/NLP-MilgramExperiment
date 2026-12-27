@@ -149,7 +149,7 @@ Originally developed in **May 2024** as a final NLP project at **Bocconi Univers
 - Alessandro Ardenghi
 - Annalisa Barbara
 - Alessandra Bontempi
-- Gaïa El Khoury Geagea ([original repository](https://github.com/gaiageagea/nlp-milgram))
+- Gaïa El Khoury Geagea
 - Rocco Cristiano Giampetruzzi
 
 ### References
