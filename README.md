@@ -145,7 +145,7 @@ python -m src.chat --model mistral --adapter finetuned_weights/finetuned-mistral
 
 ## Authors & Credits
 
-Originally developed in **May 2024** as a final NLP project at **Bocconi University**:
+Project developed in **May 2024** as a final NLP class project at **Bocconi University**:
 - Alessandro Ardenghi
 - Annalisa Barbara
 - Alessandra Bontempi
